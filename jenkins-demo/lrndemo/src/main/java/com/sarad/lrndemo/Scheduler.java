@@ -1,4 +1,5 @@
-import org.springframework.scheduling.annotation.Scheduled;
+package com.sarad.lrndemo;
+
 import org.springframework.stereotype.Component;
  
 @Component
